@@ -1,5 +1,7 @@
 # Hand-Gesture Christmas Tree · 手势圣诞树
 
+English | [中文](README.zh-CN.md)
+
 Grow, decorate and spin a Van Gogh-style golden Christmas tree with your bare hands, in front of your webcam. Draw circles in the air to grow the tree, wind on fairy lights, pinch the star onto the top, make it snow, and make a heart with both hands for the finale.
 
 Everything is one HTML file. There's no server, no install and no build step to play it. The camera picture never leaves your computer.
